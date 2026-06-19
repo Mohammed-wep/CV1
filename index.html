@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body { background-color: #f8f9fa; text-align: right; }
+        .profile-img { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .hero-section { background: #007bff; color: white; padding: 60px 0; }
+        .about-me-text { max-width: 700px; margin: 15px auto 0; font-size: 1.1rem; line-height: 1.6; }
+        .btn-skills { width: 100%; text-align: right; display: flex; justify-content: space-between; align-items: center; }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <img src="img.jpeg" alt="صورتي" class="profile-img mb-3"> 
+            <h1 class="display-4">محمد عبدالعزيز</h1>
+            <p class="lead font-weight-bold">برمجة حاسب وتطوير الويب سايت</p>
+            
+            <div class="about-me-text">
+                <p>مطور ويب شغوف، أبلغ من العمر 21 عاماً، أسعى دائماً لتطوير مهاراتي التقنية ومواكبة أحدث التقنيات في عالم البرمجة. أطمح للمساهمة في مشاريع مبتكرة تخدم المجتمع التقني.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">معلومات التواصل</h5>
+                        <p class="mb-1">📧 mohmdalmran721@gmail.com</p>
+                        <p class="mb-1">📞 0559553039</p>
+                        <p class="mb-0">📍 الرياض، السعودية</p>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-header bg-white p-0">
+                        <button class="btn btn-link btn-skills text-primary text-decoration-none" type="button" data-toggle="collapse" data-target="#skillsCollapse">
+                        <span>عرض المهارات التقنية</span>
+                            <small>▼</small>
+                        </button>
+                    </div>
+                    <div class="collapse" id="skillsCollapse">
+                        <div class="card-body">
+                            <div class="d-flex flex-wrap" style="gap: 5px;">
+                                <span class="badge badge-primary p-2">HTML</span>
+                                <span class="badge badge-primary p-2">CSS</span>
+                                <span class="badge badge-primary p-2">Bootstrap</span>
+                                <span class="badge badge-info p-2 text-white">JavaScript</span>
+                                <span class="badge badge-info p-2 text-white">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <section class="mb-5">
+                    <h2 class="border-bottom pb-2">الملخص المهني</h2>
+                    <p>أبلغ من العمر 21 عاماً، طالب طموح أمتلك مهارات في أساسيات البرمجة وأسعى لتعميق معرفتي في بناء الأنظمة والمواقع الإلكترونية المتكاملة.</p>
+                </section>
+
+                <section>
+                    <h2 class="border-bottom pb-2">التعليم</h2>
+                    <div class="mb-3 p-3 bg-white shadow-sm rounded">
+                        <h5 class="text-primary">دبلوم برمجة حاسب وتطوير ويب سايت</h5>
+                        <p class="mb-1">كلية الاتصالات والمعلومات التقنية</p>
+                        <p class="text-muted mb-0">الفترة المتوقعة: 2022 - 2026</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/jquery-3.5.1.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
